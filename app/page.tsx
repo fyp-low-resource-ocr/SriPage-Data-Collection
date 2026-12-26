@@ -1,4 +1,4 @@
-import { ArrowRight, ArrowUpRight, FileText, Languages, Save, ScanLine } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Eye, FileText, Languages, Save, ScanLine } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 import { PublicFormsHeader } from "@/features/public-data-collection/components/public-forms-header";
@@ -16,10 +16,10 @@ export default function HomePage() {
           <div className="home-intro">
             <span className="home-intro-label">A workspace for Sri Lankan documents</span>
             <h1 id="home-title">Prepare forms.<br />Annotate PDFs.</h1>
-            <p>Create sample Sinhala form details and turn multilingual documents into structured annotations.</p>
+            <p>Annotate multilingual forms or open a PDF and its annotation JSON to review your work.</p>
             <div className="home-actions">
               <Link href="/annotate" className="button button-primary"><ScanLine size={17} /> Annotate a PDF <ArrowUpRight size={17} /></Link>
-              <Link href="/public-forms" className="button button-secondary"><FileText size={17} /> Generate form details</Link>
+              <Link href="/visualize" className="button button-secondary"><Eye size={17} /> Visualize</Link>
             </div>
             <div className="home-language-note"><Languages size={16} aria-hidden="true" /> Sinhala · Tamil · English</div>
           </div>
